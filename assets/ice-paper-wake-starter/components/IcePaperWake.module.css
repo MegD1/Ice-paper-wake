@@ -1,0 +1,15 @@
+.root {
+  position: relative;
+  width: min(100%, 840px);
+  aspect-ratio: 1.16 / 1;
+  overflow: visible;
+  background: transparent;
+  isolation: isolate;
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}

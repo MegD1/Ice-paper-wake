@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ice-paper-wake"
+  short_description: "Build pointer-driven WebGL paper-lift wakes"
+  default_prompt: "Use $ice-paper-wake to make this image lift and curl under fast pointer movement."
